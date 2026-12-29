@@ -65,7 +65,7 @@ def make_payload(cfg, creator=None, result=True):
     embed = {
         "title": title, "description": description,
         "color": int(cfg["embed_color"][1:], 16),
-        "footer": {"text": "Glaze Wanderer • Palace of Glaze"},
+        "footer": {"text": "Lumi • Palace of Glaze"},
         "timestamp": datetime.now(timezone.utc).isoformat()
     }
     if not test:
