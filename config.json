@@ -1,0 +1,40 @@
+{
+  "sender_name": "Glaze Wanderer",
+  "avatar_url": "",
+  "embed_color": "#C5A45D",
+  "role_id": "",
+  "poll_seconds": 120,
+  "offline_confirmations": 2,
+  "creators": [
+    {
+      "username": "okejio7",
+      "display_name": "OkejiO",
+      "enabled": true,
+      "platform": "tiktok"
+    },
+    {
+      "username": "jangie.ya",
+      "display_name": "Jangie",
+      "enabled": true,
+      "platform": "tiktok"
+    },
+    {
+      "username": "theonlyjin",
+      "display_name": "Jin",
+      "enabled": false,
+      "platform": "tiktok"
+    },
+    {
+      "username": "ur_peachy",
+      "display_name": "Peachhyy",
+      "enabled": false,
+      "platform": "tiktok"
+    },
+    {
+      "username": "ninsx.xs",
+      "display_name": "Nins",
+      "enabled": false,
+      "platform": "tiktok"
+    }
+  ]
+}
